@@ -4,6 +4,7 @@ public class SpawnManager : MonoBehaviour
 {
     public float SpawnSpeed = 1f; // Speed at which objects are spawned
     public GameObject objectToSpawn; // The object to be spawned
+    private float spawnRadius = 5f; // The radius within which objects will be spawned
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
