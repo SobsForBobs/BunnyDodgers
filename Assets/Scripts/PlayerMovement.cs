@@ -52,4 +52,10 @@ public class PlayerMovement : MonoBehaviour
         // Move the player in the specified direction
         Move(movementDirection);
     }
+
+    private void OnDrawGizmosSelected()
+    {
+        Gizmos.color = new Color(1f, 0.2f, 0.8f); /// Set the color of the gizmo to orange
+        Gizmos.DrawLine(transform.position, transform.forward * 500f); /// Draw a line from the player's position in the forward direction for 500 units
+    }
 }
